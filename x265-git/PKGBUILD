@@ -1,8 +1,8 @@
 #!/hint/bash
 
 pkgname=x265
-pkgver=4.3
-pkgrel=4.1
+pkgver=4.4
+pkgrel=2.1
 pkgdesc='Open source H.265/HEVC video encoder (git version)'
 arch=('x86_64')
 url='https://bitbucket.org/multicoreware/x265_git'
@@ -22,8 +22,8 @@ options=('!debug')
 prepare() {
     # Un-break builds
     # sed -i '/#include <limits>/a #include <cstdint>' x265_git/source/dynamicHDR10/json11/json11.cpp
-    # TODO: revisit this, as x265-git is now v4.3, and arch might be updating that (`X265_BUILD 217`) in a week
-    sed -i '/set(X265_BUILD 2[0-9][0-9])/cset(X265_BUILD 217)' x265/source/CMakeLists.txt
+    # TODO: revisit this, as x265-git is now v4.4, and arch might be updating that (`X265_BUILD 224`) in a week
+    sed -i '/set(X265_BUILD 2[0-9][0-9])/cset(X265_BUILD 224)' x265/source/CMakeLists.txt
 }
 
 build() {
