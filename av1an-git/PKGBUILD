@@ -1,8 +1,8 @@
 #!/hint/bash
 
 pkgname=av1an-git
-pkgver=r2488.0fa433c0
-pkgrel=2
+pkgver=r2569.641ce62d
+pkgrel=3
 pkgdesc='A cross-platform all-in-one tool for streamlining AV1 encoding'
 arch=('x86_64')
 url='https://github.com/master-of-zen/Av1an'
@@ -16,11 +16,14 @@ optdepends=(
     'libvpx: VPX encoder support'
     'vmaf: VMAF calculation support'
     'mkvtoolnix-cli: mkvmerge support'
-    'ffms2: FFMS2 chunk detection support'
-    'vapoursynth-plugin-lsmashsource: L-SMASH chunk detection support'
+    'ffms2: Vapoursynth source filter'
+    'vapoursynth-plugin-bestsource: Vapoursynth source filter'
+    'vapoursynth-plugin-lsmashsource: Vapoursynth source filter'
+    'vapoursynth-plugin-vszip: VSZip Metrics support'
+    'vapoursynth-plugin-vship: GPU accelerated metrics'
 )
 provides=('av1an')
-source=("git+https://github.com/master-of-zen/Av1an.git")
+source=("git+https://github.com/master-of-zen/Av1an.git#branch=v0")
 sha256sums=('SKIP')
 options=('!debug')
 
